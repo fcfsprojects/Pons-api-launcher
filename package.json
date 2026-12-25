@@ -1,0 +1,21 @@
+{
+  "name": "pons-api-launcher",
+  "version": "1.0.0",
+  "description": "AI-agent skill and CLI to generate a local EVM wallet and launch v3 meme tokens on Pons (Robinhood Chain) through the Pons Launch API.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "pons-launcher": "./scripts/pons.mjs"
+  },
+  "scripts": {
+    "pons": "node scripts/pons.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "viem": "^2.21.55"
+  }
+}
