@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Secrets — never commit wallets, API keys, or env files
+.env
+.env.*
+!.env.example
+wallet.json
+**/wallet.json
+api-key
+**/api-key
+*.key
+*.pem
+*.p12
+*.keystore
+.pons-launcher/
+pons-launcher/
+
+# Local launch artifacts
+*.preview.json
+logo-cache/
+tmp/
+.DS_Store
